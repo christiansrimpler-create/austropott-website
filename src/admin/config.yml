@@ -6,7 +6,7 @@ backend:
   name: github
   repo: christiansrimpler-create/austropott-website
   branch: main
-  automatic_deployments: true
+  skip_ci: false
 
 media_folder: src/assets/img
 public_folder: /assets/img
