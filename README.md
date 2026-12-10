@@ -4,8 +4,8 @@ Website des Theater-Trios austroPott (Theater im Dortmunder U).
 Gebaut mit [Eleventy](https://www.11ty.dev), Inhalte pflegbar über
 [Sveltia CMS](https://github.com/sveltia/sveltia-cms) unter `/admin/`.
 
-- **Live (Vorschau):** https://christiansrimpler-create.github.io/austropott-website/
-- **Redaktion:** https://christiansrimpler-create.github.io/austropott-website/admin/
+- **Live (Vorschau):** https://austropott.de/
+- **Redaktion:** https://austropott.de/admin/
   (Anleitung: [ANLEITUNG-REDAKTION.md](ANLEITUNG-REDAKTION.md))
 
 ## Struktur

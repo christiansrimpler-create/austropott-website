@@ -5,10 +5,12 @@ wie man Inhalte der Website ohne technische Kenntnisse ändert.
 
 ## So kommen Sie in den Redaktionsbereich
 
-1. Im Browser öffnen: **https://christiansrimpler-create.github.io/austropott-website/admin/**
-   (nach dem Umzug auf die eigene Domain: https://www.austropott.de/admin/)
+1. Im Browser öffnen: **https://austropott.de/admin/**
 2. Auf **„Sign In Using Access Token“** klicken und den Zugangsschlüssel einfügen
    (wird bei der Einrichtung einmal gemeinsam hinterlegt – der Browser merkt ihn sich danach).
+   Nach dem Löschen von Browserdaten, auf einem anderen Browser oder Gerät fragt die
+   Seite erneut nach dem Schlüssel. Falls er nicht mehr vorliegt: bei Christian melden,
+   er erzeugt einen neuen.
 
 ## Was Sie bearbeiten können
 
